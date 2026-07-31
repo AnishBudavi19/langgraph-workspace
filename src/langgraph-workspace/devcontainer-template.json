@@ -1,0 +1,9 @@
+{
+  "id": "langgraph-workspace",
+  "version": "1.0.0",
+  "name": "LangGraph + Devin CLI workspace",
+  "description": "LangGraph Python workspace with Devin CLI, Node 22, Python 3, and GitHub CLI, with automatic corporate TLS-interception CA handling.",
+  "documentationURL": "https://github.com/AnishBudavi19/langgraph-workspace",
+  "publisher": "AnishBudavi19",
+  "options": {}
+}
