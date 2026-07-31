@@ -2,7 +2,7 @@
 
 A Podman-based Dev Container with **LangGraph**, **Devin CLI**, Node 22, Python 3, and gh — plus GPU passthrough and automatic handling of corporate TLS-interception proxies.
 
-<https://github.com/ravikiranvs/devin-template>
+<https://github.com/AnishBudavi19/langgraph-workspace>
 
 > **Podman only.** The container config uses Podman-specific args that Docker will reject.
 
