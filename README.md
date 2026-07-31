@@ -34,7 +34,7 @@ npm install -g @devcontainers/cli
 ```powershell
 # --use-system-ca lets Node trust a corporate proxy root already in the Windows store.
 $env:NODE_OPTIONS = "--use-system-ca"
-devcontainer templates apply --template-id ghcr.io/ravikiranvs/devin-template/devin-workspace:latest --workspace-folder .
+devcontainer templates apply --template-id ghcr.io/AnishBudavi19/langgraph-workspace/langgraph-workspace:latest --workspace-folder .
 ```
 
 > `apply` is a one-time copy and won't overwrite an existing `.devcontainer/`. To pick up template updates, delete the folder and re-apply.
